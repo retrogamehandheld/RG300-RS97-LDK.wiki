@@ -1,4 +1,4 @@
-Anbernic official store listing for the latest version: https://www.aliexpress.com/item/1000005649678.html?spm=2114.12010615.8148356.29.4a67f2d8mcTQfj&spm=a2g1y.12024536.hotSpots_308239716.0
+Anbernic official store listing for the latest version: [RS-97](https://www.aliexpress.com/item/1000005649678.html?spm=2114.12010615.8148356.29.4a67f2d8mcTQfj&spm=a2g1y.12024536.hotSpots_308239716.0)
 
 Screen: 3.0 inch 320 x 240<br>
 CPU: 528MHz MIPS (JZ4760/4760b)<br>
