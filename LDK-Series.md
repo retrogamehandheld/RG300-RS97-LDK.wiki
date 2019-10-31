@@ -4,7 +4,7 @@ The LDK or Little Dragon King line of devices use similar hardware to the RS-97s
 [AliExpress link for landscape](https://www.aliexpress.com/item/33034932303.html?spm=a2g0o.productlist.0.0.72a618e7vZXRNY&algo_pvid=4cc0c308-2e50-4db6-b8ed-7158e37a81c5&algo_expid=4cc0c308-2e50-4db6-b8ed-7158e37a81c5-2&btsid=e65aa2d1-008e-4f1c-a086-1806cee2ffe4&ws_ab_test=searchweb0_0,searchweb201602_9,searchweb201603_52)<br>
 
 **Specs**:<br>
-Screen:
+Screen:<br>
 2.6 inch 4:3 (Portrait) 320x240<br>
 2.7 inch 4:3 (Landscape) 320x240<br>
 CPU: JZ4760(B) MIPS<br>
