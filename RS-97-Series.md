@@ -1,1 +1,11 @@
-Reserved
+Anbernic official store listing for the latest version: https://www.aliexpress.com/item/1000005649678.html?spm=2114.12010615.8148356.29.4a67f2d8mcTQfj&spm=a2g1y.12024536.hotSpots_308239716.0
+
+Screen: 3.0 inch 320 x 480
+CPU: 528MHz MIPS (JZ4760/4760b)
+RAM: 128MB DDR2 
+Internal SD: 16GB
+Charging Port: MiniUSB
+
+RetroFW link: [Justley's Site](https://rs97.bitgala.xyz/ALL%20RetroFW%20V1.2%20CFW/RS97_v1.0_v2.0_v1.0_S/RG_RS97_v1.0_v2.0_v1.0_S_29-10-19.img.7z) 
+
+Note that you will need to know what version of the RS-97 you have to install the custom firmware. The version is printed on the board under the battery. 
