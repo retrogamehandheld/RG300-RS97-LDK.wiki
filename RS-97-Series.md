@@ -6,6 +6,6 @@ RAM: 128MB DDR2
 Internal SD: 16GB
 Charging Port: MiniUSB
 
-RetroFW link: [Justley's Site](https://rs97.bitgala.xyz/ALL%20RetroFW%20V1.2%20CFW/RS97_v1.0_v2.0_v1.0_S/RG_RS97_v1.0_v2.0_v1.0_S_29-10-19.img.7z) 
+RetroFW link: [Jutley's Site](https://rs97.bitgala.xyz/ALL%20RetroFW%20V1.2%20CFW/RS97_v1.0_v2.0_v1.0_S/RG_RS97_v1.0_v2.0_v1.0_S_29-10-19.img.7z) 
 
 Note that you will need to know what version of the RS-97 you have to install the custom firmware. The version is printed on the board under the battery. 
