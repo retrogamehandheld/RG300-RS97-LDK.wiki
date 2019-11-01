@@ -1,4 +1,4 @@
-The RS-97 Plus is an evolution of the original RS-97, adding a larger battery and a slider controller nub. The first version used a 30Hz screen and was univerally derided. Version 2 finally added a 60 Hz screen back in, while the Anniversary Edition upgraded the screen to IPS, and added dragon highlights (but is still considered a v2). 
+The RS-97 Plus is an evolution of the original RS-97, adding a larger battery and a slider controller nub. The first version used a 30Hz screen and was univerally derided. Version 2 finally added a 60 Hz screen back in, while the Anniversary Edition upgraded the screen to IPS, and added dragon highlights (but is still considered a v2). Important note about the IPS/Dragon version is that mass storage does not work on RetroFW.
 
 Anbernic official AliExpress listing: [RS-97 Plus](https://www.aliexpress.com/item/33045526824.html?spm=2114.12010615.8148356.3.4a67f2d8mcTQfj&spm=a2g1y.12024536.hotSpots_308239716.1)
 
