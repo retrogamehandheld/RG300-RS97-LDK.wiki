@@ -5,7 +5,7 @@ The LDK or Little Dragon King line of devices use similar hardware to the RS-97s
 
 |**Specs**||
 |---|---|
-|Screen|2.6 inch 4:3 (Portrait) 320x240 or 2.7 inch 4:3 (Landscape) 320x240|
+|Screen|2.6 inch 4:3 (Portrait) 320x240<br> 2.7 inch 4:3 (Landscape) 320x240|
 |CPU| JZ4760(B) MIPS|
 |RAM| 128M DDR2|
 |Internal SD| 16GB|
