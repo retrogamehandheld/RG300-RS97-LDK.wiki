@@ -1,0 +1,3 @@
+# RetroFW Custom Firmware
+
+RetroFW is a custom firmware developed initally from the UselessFW project as well as others, and is meant to provide an OpenDingux-like experience for processors not currently supported by OpenDingux, primarily the Ingenic JZ4760 and 4760B processors. It uses n evolution o OpenDingux's Gmenu2X called GmenuNX (which has since been ported to OpenDingux as well) and uses the IPK package management type. Most binaries from OpenDingux can run under RetroFW and vice versa, but the package formats are completely incompatible. 
